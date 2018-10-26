@@ -8,7 +8,7 @@ SWEP.Author = "Vaas Kahn Grim"
 ---------------------
 CHANGE THIS TO "vaas_weapon_base" when you make your new sweps with it
 ---------------------
-SWEP.Base = "weapon_base"
+SWEP.Base = "vaas_weapon_base"
 
 ---------------------
 name of the weapon
