@@ -6,7 +6,7 @@ SWEP AUTHOR NAME HERE
 SWEP.Author = "Vaas Kahn Grim"
 
 ---------------------
-CHANGE THIS TO "vaas_weapon_base" when you make your new sweps with it]]
+CHANGE THIS TO "vaas_weapon_base" when you make your new sweps with it
 ---------------------
 SWEP.Base = "weapon_base"
 
@@ -26,162 +26,162 @@ what you see in first person view
 SWEP.ViewModel = "models/weapons/v_DC15A.mdl"
 
 ---------------------
-if its upside down in first person set this to true]]
+if its upside down in first person set this to true
 ---------------------
 SWEP.ViewModelFlip = false
 
 ---------------------
-keep this false unless you don't see hands properly]]
+keep this false unless you don't see hands properly
 ---------------------
 SWEP.UseHands = false
 
 ---------------------
-what other players see you holding]]
+what other players see you holding
 ---------------------
 SWEP.WorldModel = "models/weapons/W_DC15A.mdl"
 
-set to "ar2" for rifle like weapons, set to "pistol" for pistols.]]
+set to "ar2" for rifle like weapons, set to "pistol" for pistols.
 
 ---------------------
 SWEP.SetHoldType = "ar2"
 ---------------------
 
-set to same as above just in case something tries to overide SWEP.SetHoldType]]
+set to same as above just in case something tries to overide SWEP.SetHoldType
 ---------------------
 SWEP.DEFAULTHOLD = "ar2"
 
 ---------------------
-how heavy your swep is? I guess it could be useful so why the hell not put it here for you]]
+how heavy your swep is? I guess it could be useful so why the hell not put it here for you
 ---------------------
 SWEP.Weight = 5
 
 ---------------------
-switch to this weapon when you pick it up?]]
+switch to this weapon when you pick it up?
 ---------------------
 SWEP.AutoSwitchTo = true
 
 ---------------------
-switch from this weapon when you pick up another?]]
+switch from this weapon when you pick up another?
 ---------------------
 SWEP.AutoSwitchFrom = false
 
 ---------------------
-which key do you want to press to get to this weapon? 1,2,3,4,5 or 6]] 
+which key do you want to press to get to this weapon? 1,2,3,4,5 or 6
 ---------------------
 SWEP.Slot = 0
 
 ---------------------
-basically sort order of weapons on the same slot. 0 will be highest and 99 at botem of list]]
+basically sort order of weapons on the same slot. 0 will be highest and 99 at bottom of list
 ---------------------
 SWEP.SlotPos = 0
 
 ---------------------
-apparently important. I suggest leave false unless you think it needs to be true]]
+apparently important. I suggest leave false unless you think it needs to be true
 ---------------------
 SWEP.DrawAmmo = false
 
 ---------------------
-a crosshair thats basic and default with garrysmod. true if you want it, false if you don't]]
+a crosshair thats basic and default with garrysmod. true if you want it, false if you don't
 ---------------------
 SWEP.DrawCrosshair = true
 
 ---------------------
-where it will be in the q-menu]]
+where it will be in the q-menu
 ---------------------
 SWEP.Category = "Vaas Weapon Base"
 
 ---------------------
-will it even show up in q-menu?]]
+will it even show up in q-menu?
 ---------------------
 SWEP.Spawnable = true
 
 ---------------------
-is it only spawnable by BADMINS]]
+is it only spawnable by BADMINS
 ---------------------
 SWEP.AdminSpawnable = true
 
 ---------------------
-the laser that actually fires out the gun. don't fuck with this unless you know how effects work in lua]]
+the laser that actually fires out the gun. don't fuck with this unless you know how effects work in lua
 ---------------------
 SWEP.TracerName = "fucking_laser"
 
 ---------------------
-its a laser gun, best not to change the tracer count unless its a Republic shotgun or something]]
+its a laser gun, best not to change the tracer count unless its a Republic shotgun or something
 ---------------------
 SWEP.TracerCount = 1
 
 ---------------------
-how much ammo per clip]]
+how much ammo per clip
 ---------------------
 SWEP.Primary.ClipSize = 50
 
 ---------------------
-ammo in reserve]]
+ammo in reserve
 ---------------------
 SWEP.Primary.DefaultClip = 200
 
 ---------------------
-ammo type, leave the same or getting ammo is a bitch for players]]
+ammo type, leave the same or getting ammo is a bitch for players
 ---------------------
 SWEP.Primary.Ammo = "ar2"
 
 ---------------------
-single shot or automatic? will have better method later for this]]
+single shot or automatic? will have better method later for this
 ---------------------
 SWEP.Primary.Automatic = true
 
 ---------------------
-how much damage for each shot]]
+how much damage for each shot
 ---------------------
 SWEP.Primary.Damage = 10
 
 ---------------------
-how many blasts come out per shot? leave as 1 unless its a shotgun or something]]
+how many blasts come out per shot? leave as 1 unless its a shotgun or something
 ---------------------
 SWEP.Primary.NumShots = 1
 
 ---------------------
-how much it spreads out when firing. keep in mind that its easy to fuck up this one. keep the number small]]
+how much it spreads out when firing. keep in mind that its easy to fuck up this one. keep the number small
 ---------------------
 SWEP.Primary.Spread = 0.02
 
 ---------------------
-noticed nothing changing from this so ignore unless you know what to do with it.]]
+noticed nothing changing from this so ignore unless you know what to do with it.
 ---------------------
 SWEP.Primary.Cone = 0
 
 ---------------------
-how long between each shot being fired from the gun. lower is faster]]
+how long between each shot being fired from the gun. lower is faster
 ---------------------
 SWEP.Primary.Delay = 0.2
 
 ---------------------
-how long it takes to begin reloading the gun. For later features to use. leave default for now]]
+how long it takes to begin reloading the gun. For later features to use. leave default for now
 ---------------------
 SWEP.ReloadDelay = 0.5
 
 ---------------------
-how far you zoom in? will redo this later probably]]
+how far you zoom in? will redo this later probably
 ---------------------
 SWEP.ZoomLevelA = 60
 
 ---------------------
-how fast you zoom in]]
+how fast you zoom in
 ---------------------
 SWEP.ZoomLevelB = .2 --zoom speed
 
 ---------------------
-can you zoom in at all?]]
+can you zoom in at all?
 ---------------------
 SWEP.zoomEnabled = true
 
 ---------------------
-don't bother changing the sound for reloading unless you really want to]]
+don't bother changing the sound for reloading unless you really want to
 ---------------------
 SWEP.ReloadSound = Sound("weapons/shared/standard_reload.ogg")
 
 ---------------------
-leave these unchanged for now, will probably rework later for other uses]]
+leave these unchanged for now, will probably rework later for other uses
 ---------------------
 SWEP.Secondary.ClipSize = -1
 SWEP.Secondary.DefaultClip = -1
@@ -189,12 +189,12 @@ SWEP.Secondary.Ammo = "none"
 SWEP.Secondary.Automatic = false
 
 ---------------------
-do you want to drop it on death? not sure what any starwarsRP server would want that considering lots of minges join servers to RDM]]
+do you want to drop it on death? not sure what any starwarsRP server would want that considering lots of minges join servers to RDM
 ---------------------
 SWEP.ShouldDropOnDie = false
 
 ---------------------
-the sound of the gun when you shoot it]]
+the sound of the gun when you shoot it
 ---------------------
 local ShootSound = Sound("weapons/dc15a/dc15a_fire.ogg")
 
