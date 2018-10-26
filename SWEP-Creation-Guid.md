@@ -102,8 +102,10 @@ SWEP.AdminSpawnable = true
 
 ---------------------
 the laser that actually fires out the gun. don't fuck with this unless you know how effects work in lua
+
+OPTIONS: blue, red, green, yellow, orange, cyan and purple
 ---------------------
-SWEP.TracerName = "fucking_laser"
+SWEP.TracerName = "blue"
 
 ---------------------
 its a laser gun, best not to change the tracer count unless its a Republic shotgun or something
